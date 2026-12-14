@@ -55,6 +55,21 @@ As on a device: the app's handler is never reached by implicit null checks, and 
 run to completion. Checked on a Samsung SM-G990E (Android 16): with the handler installed, run 1
 and run 2 both complete all 200,000 iterations and the handler is reached 0 times.
 
+## Logs
+
+Captured from the runs above, so the result can be checked without building the app. Home
+directory paths are shortened to `~`.
+
+| Run | apksim | Device (SM-G990E, Android 16) |
+|---|---|---|
+| 1. `channel` | [crashes](logs/apksim-1-channel.log) | [survives](logs/device-1-channel.log) |
+| 2. `plain` | [crashes](logs/apksim-2-plain.log) | [survives](logs/device-2-plain.log) |
+| 3. no handler | [survives](logs/apksim-3-no-handler.log) | |
+| 4. `chain` | [survives, handler hit per NPE](logs/apksim-4-chain.log) (trimmed) | |
+
+The apksim logs are the full console output of each run. The device logs are logcat filtered to
+`SigRepro` and the crash tags (`AndroidRuntime`, `DEBUG`, `libc`), which stay empty.
+
 ## Real-world impact
 
 Any app shipping Crashlytics NDK crashes at random under apksim. The crash stack ends in

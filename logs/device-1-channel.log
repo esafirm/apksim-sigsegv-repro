@@ -1,0 +1,18 @@
+# device: SM-G990E, Android 16 (API 36), mode=channel
+# app pid after run: 3577
+--------- beginning of main
+12-14 21:36:48.515  3577  3577 I SigRepro: SIGSEGV handler installed, previous handler was a SA_SIGINFO handler
+12-14 21:36:48.515  3577  3577 I SigRepro: SIGSEGV handler installed, previous handler was a SA_SIGINFO handler
+12-14 21:36:48.515  3577  3577 I SigRepro: mode=channel, running 200000 iterations...
+12-14 21:36:48.671  3577  3613 I SigRepro: iteration 20000, NPEs so far: 20000
+12-14 21:36:48.791  3577  3613 I SigRepro: iteration 40000, NPEs so far: 40000
+12-14 21:36:48.915  3577  3613 I SigRepro: iteration 60000, NPEs so far: 60000
+12-14 21:36:49.040  3577  3613 I SigRepro: iteration 80000, NPEs so far: 80000
+12-14 21:36:49.193  3577  3613 I SigRepro: iteration 100000, NPEs so far: 100000
+12-14 21:36:49.392  3577  3613 I SigRepro: iteration 120000, NPEs so far: 120000
+12-14 21:36:49.666  3577  3613 I SigRepro: iteration 140000, NPEs so far: 140000
+12-14 21:36:49.841  3577  3613 I SigRepro: iteration 160000, NPEs so far: 160000
+12-14 21:36:50.015  3577  3613 I SigRepro: iteration 180000, NPEs so far: 180000
+12-14 21:36:50.195  3577  3613 I SigRepro: iteration 200000, NPEs so far: 200000
+12-14 21:36:50.195  3577  3613 I SigRepro: Survived 200000 iterations (200000 NPEs handled). No crash.
+
